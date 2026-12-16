@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+statsmodels
+reportlab
+jupyter
+pyodbc
+python-dotenv
